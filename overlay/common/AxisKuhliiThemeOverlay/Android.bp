@@ -1,0 +1,9 @@
+//
+// SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "AxisKuhliiThemeOverlay",
+    product_specific: true,
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+  SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Enable expressive typography alignment where supported -->
+    <string name="config_headlineFontFamily" translatable="false">josefin-sans</string>
+    <string name="config_bodyFontFamily" translatable="false">inter</string>
+</resources>
