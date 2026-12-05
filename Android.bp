@@ -1,0 +1,7 @@
+//
+// SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+soong_namespace {
+}
