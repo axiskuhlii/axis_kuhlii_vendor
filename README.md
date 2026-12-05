@@ -2,6 +2,8 @@
 
 Core OS vendor configuration layer for **Axis Kuhlii OS** (Android 17 / `ak-17.0`, trunk-stable `cp2a`), mapped into the source tree at `vendor/axis_kuhlii`.
 
+- **Branches:** `master` (default) and `ak-17.0` (Android 17 release branch, kept in sync with `master`)
+
 ---
 
 ## Usage in Device Product Makefiles
