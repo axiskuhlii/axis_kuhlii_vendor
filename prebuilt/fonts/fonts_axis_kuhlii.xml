@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPDX-FileCopyrightText: 2026 Axis Kuhlii Project
+  SPDX-License-Identifier: Apache-2.0
+-->
+<familyset version="23">
+  <family name="josefin-sans">
+    <font weight="400" style="normal">JosefinSans-Variable.ttf</font>
+    <font weight="500" style="normal">JosefinSans-Variable.ttf</font>
+    <font weight="600" style="normal">JosefinSans-Variable.ttf</font>
+    <font weight="700" style="normal">JosefinSans-Variable.ttf</font>
+  </family>
+  <family name="inter">
+    <font weight="400" style="normal">Inter-Variable.ttf</font>
+    <font weight="500" style="normal">Inter-Variable.ttf</font>
+    <font weight="600" style="normal">Inter-Variable.ttf</font>
+  </family>
+</familyset>
