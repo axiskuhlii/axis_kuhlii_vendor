@@ -10,3 +10,10 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 $(call inherit-product, vendor/axis_kuhlii/config/version.mk)
 $(call inherit-product, vendor/axis_kuhlii/config/branding.mk)
 $(call inherit-product, vendor/axis_kuhlii/config/packages.mk)
+
+# Theme overlay and SELinux property rules
+PRODUCT_PACKAGES += \
+    AxisKuhliiThemeOverlay
+
+SYSTEM_EXT_PUBLIC_SEPOLICY_DIRS += \
+    vendor/axis_kuhlii/sepolicy/common

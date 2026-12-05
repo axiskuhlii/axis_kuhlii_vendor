@@ -3,5 +3,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Intentionally empty in Phase 2 to keep baseline builds lean and preserve
-# non-dynamic 4.3G /system partition budgets on target hardware (e.g. ginkgo).
+# Axis Kuhlii companion system apps (packages/apps/KuhliiSettings & KuhliiUpdater)
+PRODUCT_PACKAGES += \
+    KuhliiSettings \
+    KuhliiUpdater
