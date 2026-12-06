@@ -11,7 +11,10 @@ $(call inherit-product, vendor/axis_kuhlii/config/version.mk)
 $(call inherit-product, vendor/axis_kuhlii/config/branding.mk)
 $(call inherit-product, vendor/axis_kuhlii/config/packages.mk)
 
-# Theme overlay and SELinux property rules
+# Register Soong namespace, theme overlay, and SELinux property rules
+PRODUCT_SOONG_NAMESPACES += \
+    vendor/axis_kuhlii
+
 PRODUCT_PACKAGES += \
     AxisKuhliiThemeOverlay
 
