@@ -22,8 +22,8 @@ PRODUCT_NAME := axis_kuhlii_<codename>
 
 - `Android.bp`: Soong namespace declaration for `vendor/axis_kuhlii`.
 - `config/common.mk`: Inherits upstream `vendor/lineage/config/common_full_phone.mk` and pulls in modular Axis Kuhlii makefiles.
-- `config/version.mk`: Defines `ro.axis_kuhlii.version`, `ro.axis_kuhlii.display.version`, `ro.axis_kuhlii.build.version`, `ro.axis_kuhlii.build.type`, `ro.axis_kuhlii.build.date`, and `ro.axis_kuhlii.device` (safe `UNOFFICIAL` default).
-- `config/branding.mk`: Sets `ro.axis_kuhlii.*` metadata properties and packages `bootanimation.zip`, default wallpapers, and `Josefin Sans` / `Inter` OFL-1.1 fonts.
+- `config/version.mk`: Defines `ro.axis_kuhlii.version`, `ro.axis_kuhlii.display.version`, `ro.axis_kuhlii.build.version`, `ro.axis_kuhlii.build.type`, `ro.axis_kuhlii.build.date`, and `ro.axis_kuhlii.device` (default `UNOFFICIAL`). Public channels require the `user` variant. The channel alone conveys no signature verification.
+- `config/branding.mk`: Sets `ro.axis_kuhlii.*` metadata properties, selects `bootanimation.zip` via the upstream prebuilt hook, and packages default wallpapers and `Josefin Sans` / `Inter` OFL-1.1 fonts.
 - `config/packages.mk`: Enrolls curated companion system packages (`KuhliiSettings`, `KuhliiUpdater`).
 - `overlay/common/`: Brand RRO layer (`AxisKuhliiThemeOverlay`) applying `#1E4D3B` / `#C8A45D` palette tokens and font families.
 - `prebuilt/`: Uncompressed OLED `bootanimation.zip`, optimized mobile wallpapers, and bundled OFL-1.1 fonts with upstream `OFL-*.txt` notices.
