@@ -9,9 +9,11 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.axis_kuhlii.shortname=AK \
     ro.axis_kuhlii.target.release=cp2a
 
-# Boot animation, wallpapers, and OFL-1.1 brand fonts
+# Route custom OLED bootanimation via Lineage Soong prebuilt hook (avoids PRODUCT_COPY_FILES conflict)
+$(call soong_config_set,lineage_bootanimation,prebuilt_file,vendor/axis_kuhlii/prebuilt/bootanimation/bootanimation.zip)
+
+# Wallpapers and OFL-1.1 brand fonts
 PRODUCT_COPY_FILES += \
-    vendor/axis_kuhlii/prebuilt/bootanimation/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip \
     vendor/axis_kuhlii/prebuilt/wallpapers/axis_kuhlii_wallpaper_dark.png:$(TARGET_COPY_OUT_PRODUCT)/media/wallpapers/axis_kuhlii_wallpaper_dark.png \
     vendor/axis_kuhlii/prebuilt/wallpapers/axis_kuhlii_wallpaper_light.png:$(TARGET_COPY_OUT_PRODUCT)/media/wallpapers/axis_kuhlii_wallpaper_light.png \
     vendor/axis_kuhlii/prebuilt/fonts/JosefinSans-Variable.ttf:$(TARGET_COPY_OUT_PRODUCT)/fonts/JosefinSans-Variable.ttf \
